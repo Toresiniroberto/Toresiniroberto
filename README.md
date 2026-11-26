@@ -1,16 +1,18 @@
-## Hi there 👋
+# Roberto Toresini
 
-<!--
-**Toresiniroberto/Toresiniroberto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MSc student in Electronics Engineering at Politecnico di Milano.
+Interested in IC design, Embedded and edge AI.
 
-Here are some ideas to get you started:
+📍 Milan, Italy
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Education
+- **MSc Electronics Engineering**, Politecnico di Milano (Mar 2025 – expected 2027)
+- **Erasmus**, Universitat Politècnica de València (Jan – Jun 2026)
+- **BSc Electronic and Telecommunications Engineering**, University of Brescia (2025)
+
+
+
+
+## Contact
+- LinkedIn: https://it.linkedin.com/in/roberto-toresini
+- Email: roberto.toresini@mail.polimi.it
