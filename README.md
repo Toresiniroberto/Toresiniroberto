@@ -14,5 +14,5 @@ Interested in IC design, Embedded and edge AI.
 
 
 ## Contact
-- LinkedIn: https://it.linkedin.com/in/roberto-toresini
+- LinkedIn: https://www.linkedin.com/in/roberto-toresini
 - Email: roberto.toresini@mail.polimi.it
