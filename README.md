@@ -6,9 +6,9 @@ Interested in IC design, Embedded and edge AI.
 📍 Milan, Italy
 
 ## Education
-- **MSc Electronics Engineering**, Politecnico di Milano (Mar 2025 – expected 2027)
+- **MSc Electronics Engineering**, Politecnico di Milano (Feb 2025 – expected 2027)
 - **Erasmus**, Universitat Politècnica de València (Jan – Jun 2026)
-- **BSc Electronic and Telecommunications Engineering**, University of Brescia (2025)
+- **BSc Electronic and Telecommunications Engineering**, University of Brescia (graduated Mar 2025)
 
 
 
